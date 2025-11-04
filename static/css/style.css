@@ -1,0 +1,217 @@
+body {
+    font-family: sans-serif;
+    background-color: #13264D;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ======== Contenedor principal ======== */
+article.content{  
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    width: 750px;
+    margin: 40px auto 60px auto; 
+    background-color: white;
+    border-radius: 10px;
+    padding: 50px 0 60px 0;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.content h1 {
+    font-size: 2em;
+    margin-bottom: 20px;
+    color: #01B690;
+}
+
+.content .message {
+    color: black;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.content .content-action {
+    margin-top: 20px;
+    width: 250px;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* ======== Botones generales ======== */
+.content .btn,
+.content a.signup,
+.content a.login,
+.content-form .submit {
+    display: inline-block;
+    width: 150px;
+    margin: 10px;
+    font-size: 12px;
+    padding: 10px 20px;
+    background: #FEE652; 
+    font-weight: bold;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Hover efecto */
+.content .btn:hover,
+.content a.signup:hover,
+.content a.login:hover,
+.content-form .submit:hover {
+    background: linear-gradient(45deg, #FFD500, #E6B800);
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.25);
+    cursor: pointer;
+}
+
+/* ======== Formularios ======== */
+
+.content-form h1 {
+    text-align: center;
+    margin-top: 20px;
+    padding: 0 20px 0 0;
+}
+
+.content-form .error {
+    color: red;
+    margin-bottom: 15px;
+}
+
+article.content-form {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    width: 750px;
+    margin: 40px auto 60px auto;
+    background: linear-gradient(to right, #f0f0f0, #d9d9d9);
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.content-form form {
+    display: flex;
+    flex-direction: column;
+    margin: 20px 0;
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin: 20px;
+}
+
+.content-form .form-group {
+    margin-bottom: 15px;
+}
+
+.content-form label {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.content-form input,
+.content-form textarea {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.content-form .form-links {
+    margin-top: 10px;
+    text-align: center;
+}
+
+.form-links a {
+    color: #13264D;
+    text-decoration: none;
+    font-size: 10px;
+}
+
+/* ======== Navbar ======== */
+.custom-navbar {
+    background-color: #ffffff;
+    border: none;
+}
+
+.navbar-brand img {
+    height: 60px;
+}
+
+.navbar-nav .nav-link {
+    color: #13264D;
+    font-weight: 600;
+    margin: 0 12px;
+    transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: #00163a;
+}
+
+/* ======== Responsividad ======== */
+@media (max-width: 600px) {
+    article.content-form {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .content-form form {
+        padding: 10px;
+    }
+
+    .content-form h1 {
+        font-size: 1.5em;
+    }
+
+    .content-form input {
+        font-size: 1em;
+    }
+
+    .content-form .submit {
+        width: 100%;
+    }
+}
+
+@media (max-width: 900px) and (min-width: 601px) {
+    article.content-form {
+        width: 90%;
+        padding: 15px;
+    }
+
+    .content-form form {
+        padding: 15px;
+    }
+
+    .content-form h1 {
+        font-size: 1.75em;
+    }
+
+    .content-form input {
+        font-size: 1.1em;
+    }
+
+    .content-form .submit {
+        width: 100%;
+    }
+}
+
+@media (max-width: 992px) {
+    .navbar-nav {
+        margin-top: 10px;
+    }
+
+    .navbar-nav .nav-link {
+        margin: 6px 0;
+    }
+}
